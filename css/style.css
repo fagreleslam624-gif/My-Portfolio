@@ -1,0 +1,82 @@
+:root {
+    --bg-color: #f8f9fa;
+    --text-color: #212529;
+    --btn-color: #66b2ff;
+    ---dark-bg: #1f1f1f;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.navbar {
+    background-color: var(--bg-color);
+
+}
+.nav-item a {
+    color: #212529;
+}
+
+.btn-primary {
+    width: 100%;
+}
+footer{
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+body.dark-mode {
+    background-color: var(--text-color);
+    color: var(--bg-color);
+}
+
+body.dark-mode .navbar {
+    background-color: var(---dark-bg);
+}
+
+body.dark-mode .navbar-brand,
+body.dark-mode .nav-item {
+    color: var(--bg-color);
+}
+
+body.dark-mode .navbar-toggler {
+    background-color: var(--bg-color);
+}
+
+body.dark-mode .nav-item a {
+    color: #fff;
+}
+
+body.dark-mode .btn {
+    background-color: var(--btn-color);
+    border: none;
+}
+
+body.dark-mode .nav .nav-item .nav-link:hover {
+    display: inline-block;
+    color: var(--btn-color);
+}
+
+body.dark-mode .btn:hover {
+    background-color: #0d6aed;
+}
+
+body.dark-mode .card {
+    background-color: var(---dark-bg);
+    color: var(--bg-color);
+}
+
+body.dark-mode .form-control {
+    background-color: var(---dark-bg);
+    color: var(--bg-color);
+}
+
+body.dark-mode ::placeholder {
+    color: var(--bg-color);
+}
+body.dark-mode footer {
+    background-color: var(---dark-bg);
+    color: var(--bg-color);
+}
+
